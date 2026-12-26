@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.2.3](https://github.com/endoze/send_with_us/compare/v0.2.2...v0.2.3) - 2026-12-26
+
+### Other
+
+- trim debug info in the dev profile
+
 ## [0.2.2](https://github.com/endoze/send_with_us/compare/v0.2.1...v0.2.2) - 2026-12-04
 
 ### Other
