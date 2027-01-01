@@ -406,7 +406,7 @@ impl Api {
     let body = response.text().await?;
 
     if self.config.debug {
-      eprintln!("SendWithUs Response: {}", body);
+      let _ = writeln!(std::io::stderr().lock(), "SendWithUs Response: {body}");
     }
 
     match status {
